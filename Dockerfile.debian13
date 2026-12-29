@@ -1,0 +1,11 @@
+FROM debian:13
+RUN apt-get update && apt-get install -y \
+    git vim \
+    cmake build-essential libnl-3-dev \
+    devscripts
+
+RUN mkdir -p /oonf/mount
+ADD build-oonf-in-container.sh-debian13 /oonf/build-oonf-in-container.sh
+
+WORKDIR /oonf
+CMD ["bash","./build-oonf-in-container.sh"]
