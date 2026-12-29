@@ -5,7 +5,7 @@ cd /oonf/
 git clone https://github.com/OLSR/OONF.git git-repo
 cd git-repo/
 
-git checkout 78730b71eaa216972788b9dd2f75eb5c5cc0aaa8  # v0.15.1-?? (?? commits after tag 0.15.1)
+git checkout 78730b71eaa216972788b9dd2f75eb5c5cc0aaa8
 
 cd build
 cmake ..
