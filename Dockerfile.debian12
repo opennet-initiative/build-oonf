@@ -5,7 +5,7 @@ RUN apt-get update && apt-get install -y \
     devscripts
 
 RUN mkdir -p /oonf/mount
-ADD build-oonf-in-container.sh /oonf/build-oonf-in-container.sh
+ADD build-oonf-in-container.sh-debian12 /oonf/build-oonf-in-container.sh
 
 WORKDIR /oonf
 CMD ["bash","./build-oonf-in-container.sh"]
