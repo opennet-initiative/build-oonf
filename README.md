@@ -17,7 +17,7 @@ All .deb files are finally stored in $DIR of the docker host.
 
 ## Debian 12
 
-[1] commit 8397c64ee044ed87cb116b8cc213615aa085c177  # v0.15.1-96 (96 commits after tag 0.15.1)
+[1] commit 78730b71eaa216972788b9dd2f75eb5c5cc0aaa8  # v0.15.1-?? (?? commits after tag 0.15.1)
 
     docker build --network=host -f Dockerfile.debian12 -t build-oonf-debian12 .
     DIR=/tmp/oonf-build-share/
