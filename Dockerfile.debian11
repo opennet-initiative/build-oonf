@@ -15,7 +15,7 @@ RUN update-alternatives --set gcc /usr/bin/gcc-9
 RUN update-alternatives --set g++ /usr/bin/g++-9
 
 RUN mkdir -p /oonf/mount
-ADD build-oonf-in-container.sh /oonf/build-oonf-in-container.sh
+ADD build-oonf-in-container.sh-debian11 /oonf/build-oonf-in-container.sh
 
 WORKDIR /oonf
 CMD ["bash","./build-oonf-in-container.sh"]
