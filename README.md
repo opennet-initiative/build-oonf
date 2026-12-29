@@ -13,7 +13,7 @@ All .deb files are finally stored in $DIR of the docker host.
     docker build --network=host -f Dockerfile.debian11 -t build-oonf-debian11 .
     DIR=/tmp/oonf-build-share/
     mkdir $DIR
-    docker run --detach=false --rm -v $DIR:/oonf/mount build-oonf-debian11
+    docker run --network=host --detach=false --rm -v $DIR:/oonf/mount build-oonf-debian11
 
 ## Debian 12
 
@@ -22,4 +22,4 @@ All .deb files are finally stored in $DIR of the docker host.
     docker build --network=host -f Dockerfile.debian12 -t build-oonf-debian12 .
     DIR=/tmp/oonf-build-share/
     mkdir $DIR
-    docker run --detach=false --rm -v $DIR:/oonf/mount build-oonf-debian12
+    docker run --network=host --detach=false --rm -v $DIR:/oonf/mount build-oonf-debian12
